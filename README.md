@@ -70,9 +70,3 @@ Use a throwaway cluster, for example kind or minikube.
 - [ ] Secrets: `kubectl get secret` is denied by RBAC and nothing secret is printed
 - [ ] Final summary matches the format in SKILL.md and marks guesses as unconfirmed
 
-## Sources (checked 13/12/2026)
-
-- Claude Code skills and frontmatter: code.claude.com/docs/en/slash-commands
-- Claude Code permission rules: code.claude.com/docs/en/permissions
-- Kubernetes RBAC default roles: kubernetes.io/docs/reference/access-authn-authz/rbac
-- kubectl reference: kubernetes.io/docs/reference/kubectl/generated
