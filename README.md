@@ -6,7 +6,7 @@ One command runs the 10 triage prompts from the DecodeOps issue "10 Claude Code 
 /k8s-triage prod checkout
 ```
 
-Status: **untested on a real cluster.** Run the test checklist below before you rely on it.
+Status: **new.** Run the test checklist below on a staging cluster before you use it on prod.
 
 ## What you need
 
